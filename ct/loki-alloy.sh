@@ -1,6 +1,6 @@
 #!/usr/bin/env bash
 # source <(curl -fsSL https://git.community-scripts.org/community-scripts/ProxmoxVED/raw/branch/main/misc/build.func)
-source <(curl -s https://raw.githubusercontent.com/RenateStrind/ProxmoxVED/refs/heads/loki-alloy/misc/build.func)
+source <(curl -s https://raw.githubusercontent.com/RenateStrind/ProxmoxVED/refs/heads/otel-lgtm/misc/build.func)
 
 # Copyright (c) 2021-2025 tteck
 # Author: tteck (tteckster)
